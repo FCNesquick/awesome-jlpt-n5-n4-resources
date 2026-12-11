@@ -44,6 +44,7 @@ A curated, calm collection of genuinely helpful resources for Japanese beginners
 - [JLPT N4 Vocabulary List (87 Words)](https://lastchancejapanese.com/jlpt-n4-vocabulary) — Curated N4 vocabulary by domain with self-test toggles.
 - [NHK News Web Easy](https://www3.nhk.or.jp/news/easy/) — Real Japanese news articles written in simpler Japanese with furigana and audio.
 - [Tadoku Free Graded Readers](https://tadoku.org/japanese/en/free-books-en/) — Free illustrated stories graded from starter level upward.
+- [JLPT Read](https://jlptread.com/jlpt-reading) — Calm graded Japanese stories (JLPT N5–N1) with spoken audio, toggleable furigana, tap-to-lookup vocabulary, plus free no-signup kana charts, KanjiVG stroke-order animations, and printable PDF practice worksheets.
 
 ## Apps & Study Systems
 
