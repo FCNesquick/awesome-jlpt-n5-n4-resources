@@ -44,6 +44,7 @@ A curated, calm collection of genuinely helpful resources for Japanese beginners
 - [JLPT N4 Vocabulary List (87 Words)](https://lastchancejapanese.com/jlpt-n4-vocabulary) — Curated N4 vocabulary by domain with self-test toggles.
 - [NHK News Web Easy](https://www3.nhk.or.jp/news/easy/) — Real Japanese news articles written in simpler Japanese with furigana and audio.
 - [Tadoku Free Graded Readers](https://tadoku.org/japanese/en/free-books-en/) — Free illustrated stories graded from starter level upward.
+- [Japanese Tea Label Kanji Anki Deck & Pocket Guide](https://github.com/carrabre/japanese-tea-kanji-anki) — Free CC-BY-4.0 91-card Anki deck (with furigana and romaji) and interactive [Japanese tea tools hub](https://www.prefecturestea.com/japanese-tea-tools) for reading real-world Japanese tea tins, konbini bottles, and Reiwa era dates without an account.
 
 ## Apps & Study Systems
 
