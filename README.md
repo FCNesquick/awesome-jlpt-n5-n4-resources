@@ -42,6 +42,7 @@ A curated, calm collection of genuinely helpful resources for Japanese beginners
 
 - [JLPT N5 Vocabulary List (267 Words)](https://lastchancejapanese.com/jlpt-n5-vocabulary) — Grouped by topic with *"Hide English"* and *"Hide Romaji"* self-test toggles.
 - [JLPT N4 Vocabulary List (87 Words)](https://lastchancejapanese.com/jlpt-n4-vocabulary) — Curated N4 vocabulary by domain with self-test toggles.
+- [Lingrove Japanese Listening Practice](https://lingrove-app.com/play?lang=en&course=ja&next=ja-first&utm_source=github_fcnesquick&utm_medium=referral&utm_campaign=beginner_listening&utm_content=first_words_182) — Practise greetings and introductions with a short listening quiz and English prompts (7 questions, free, no signup).
 - [NHK News Web Easy](https://www3.nhk.or.jp/news/easy/) — Real Japanese news articles written in simpler Japanese with furigana and audio.
 - [Tadoku Free Graded Readers](https://tadoku.org/japanese/en/free-books-en/) — Free illustrated stories graded from starter level upward.
 
